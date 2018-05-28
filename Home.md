@@ -7,3 +7,4 @@ style.cssの各classの`font-size`の値を大きくする。
 
 **課題3**
 - **背景色と文字色を変える。**  
+style.cssの各classのカラーコードの値を変える。
